@@ -1,0 +1,17 @@
+{
+  "name": "xnk-bill-of-lading-sea-air",
+  "displayName": "Kiểm tra Vận đơn đường biển (B/L) và đường hàng không (AWB)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-bill-of-lading-sea-air",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm tra Vận đơn đường biển (B/L) và đường hàng không (AWB) - Rà soát nội dung Vận đơn đường biển | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-bill-of-lading-sea-air cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-bill-of-lading-sea-air"
+  ]
+}
